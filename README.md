@@ -25,7 +25,7 @@ Checksums for each release are in its `Another-Project-SHA256SUMS-<version>.txt`
 ![New Project](screenshots/01-new-project.png)
 
 ### Edit with live preview
-![Editor and Markdown preview](screenshots/02-editor-preview.png)
+![A web page in a Preview tab beside its HTML and CSS files](screenshots/02-live-preview.png)
 
 ### AI assistant that plans before it edits
 ![AI assistant plan](screenshots/03-ai-assistant.png)
