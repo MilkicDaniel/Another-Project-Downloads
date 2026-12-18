@@ -30,11 +30,17 @@ Checksums for each release are in its `Another-Project-SHA256SUMS-<version>.txt`
 ### AI assistant that plans before it edits
 ![AI assistant plan](screenshots/03-ai-assistant.png)
 
-### A board of tickets the assistant works through
+### The ticket board
+![Ticket board](screenshots/06-ticket-board.png)
+
+### Tickets the assistant proposes and works through
 ![Tasks board](screenshots/04-tasks-board.png)
 
 ### Review every change, step by step
 ![Walk Through](screenshots/05-walk-through.png)
+
+### Chat and ticket history
+![Chat history](screenshots/07-chat-history.png)
 
 ## Features
 
